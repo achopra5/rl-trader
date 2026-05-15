@@ -1,4 +1,4 @@
-# RL trading on SHIFT (FE570)
+# RL trading on SHIFT
 
 Gymnasium environment that connects to the SHIFT market simulator via the `shift` Python API, plus Stable-Baselines3 training scripts (PPO and DQN).
 
