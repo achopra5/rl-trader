@@ -1,0 +1,9 @@
+# RL trader — pip-installable dependencies.
+# The `shift` Python package is provided by the SHIFT / course environment
+# (not published on PyPI for generic pip installs). Install it per SHIFT docs
+# and ensure the simulator is running before training or evaluation.
+
+gymnasium>=0.29.0
+numpy>=1.24.0
+stable-baselines3>=2.0.0
+tensorboard>=2.14.0

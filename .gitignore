@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Training / evaluation outputs
+tb_ppo/
+tb_dqn/
+ckpt_ppo/
+ckpt_dqn/
+models/*.zip
+
+# Logs
+logs/*.log
+
+# Local secrets (optional)
+.env
+shift_secrets.env
+local.env
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
